@@ -21,3 +21,6 @@ pnpm-debug.log*
 
 # env
 *.local
+
+# workbuddy project data
+.workbuddy-ai/
