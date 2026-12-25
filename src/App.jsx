@@ -14,6 +14,7 @@ import {
 import { useSystemDark } from './lib/useSystemDark.js'
 import Header from './components/Header.jsx'
 import Footer from './components/Footer.jsx'
+import SearchBox from './components/SearchBox.jsx'
 import KeyboardPage from './components/KeyboardPage.jsx'
 import IndexPage from './components/IndexPage.jsx'
 import ThemeModal from './components/ThemeModal.jsx'
@@ -134,6 +135,23 @@ export default function App() {
     setSearchOpen(false)
   }, [])
 
+  // 搜索框只有一份：键盘页放在页头，索引页放进顶部工具栏。
+  const searchBox = (
+    <SearchBox
+      scheme={scheme}
+      query={query}
+      onQueryChange={setQuery}
+      open={searchOpen}
+      onOpenChange={setSearchOpen}
+      result={searchResult}
+      inputRef={searchRef}
+      onShowOnKeyboard={() => handleNavigate('keyboard', { fromSearch: true })}
+      onPickScheme={handlePickScheme}
+      page={page}
+      isMac={IS_MAC}
+    />
+  )
+
   return (
     <div className="app-shell">
       <a className="skip-link" href="#main-content">
@@ -143,18 +161,10 @@ export default function App() {
       <Header
         page={page}
         onNavigate={handleNavigate}
-        scheme={scheme}
-        onPickScheme={handlePickScheme}
-        query={query}
-        onQueryChange={setQuery}
-        searchOpen={searchOpen}
-        onSearchOpenChange={setSearchOpen}
-        searchResult={searchResult}
-        searchRef={searchRef}
+        search={page === 'keyboard' ? searchBox : null}
         onOpenTheme={handleOpenTheme}
         theme={theme}
         mode={mode}
-        isMac={IS_MAC}
       />
 
       <main id="main-content" className="page-main">
@@ -174,6 +184,7 @@ export default function App() {
             sortMode={sortMode}
             onSortChange={setSortMode}
             onNavigateKeyboard={() => handleNavigate('keyboard')}
+            search={searchBox}
           />
         )}
       </main>

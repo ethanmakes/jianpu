@@ -1,4 +1,3 @@
-import SearchBox from './SearchBox.jsx'
 import { PaletteIcon } from './Icons.jsx'
 
 const MODE_LABEL = {
@@ -10,22 +9,18 @@ const MODE_LABEL = {
 export default function Header({
   page,
   onNavigate,
-  scheme,
-  onPickScheme,
-  query,
-  onQueryChange,
-  searchOpen,
-  onSearchOpenChange,
-  searchResult,
-  searchRef,
+  search,
   onOpenTheme,
   theme,
   mode,
-  isMac,
 }) {
   return (
     <header className="site-header">
-      <div className="header-inner mx-auto w-full max-w-[1180px] px-4 sm:px-6 lg:px-8">
+      <div
+        className={`header-inner mx-auto w-full max-w-[1180px] px-4 sm:px-6 lg:px-8 ${
+          search ? '' : 'header-inner--solo'
+        }`}
+      >
         <button type="button" className="brand" onClick={() => onNavigate('keyboard')} aria-label="键谱，回到键盘页">
           <span className="brand-mark" aria-hidden="true">
             谱
@@ -57,21 +52,7 @@ export default function Header({
           </button>
         </nav>
 
-        <div className="header-search">
-          <SearchBox
-            scheme={scheme}
-            query={query}
-            onQueryChange={onQueryChange}
-            open={searchOpen}
-            onOpenChange={onSearchOpenChange}
-            result={searchResult}
-            inputRef={searchRef}
-            onShowOnKeyboard={() => onNavigate('keyboard', { fromSearch: true })}
-            onPickScheme={onPickScheme}
-            page={page}
-            isMac={isMac}
-          />
-        </div>
+        {search ? <div className="header-search">{search}</div> : null}
 
         <button type="button" className="appearance-btn" onClick={onOpenTheme} aria-label="打开外观与皮肤设置">
           <span

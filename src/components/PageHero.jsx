@@ -1,6 +1,6 @@
 export default function PageHero({ eyebrow, title, description, sealText, sealCaption = '当前方案' }) {
   const sealLength = Array.from(sealText || '').length
-  const sealSize = sealLength >= 4 ? 23 : sealLength === 3 ? 28 : 36
+  const sealSize = sealLength >= 4 ? 15 : sealLength === 3 ? 18 : 23
 
   return (
     <section className="hero">

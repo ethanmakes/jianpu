@@ -198,7 +198,7 @@ export default function KeyboardPage({
     : '三排键帽就是整张韵母表。选好方案，特殊声母用强调色标出；零声母、ü 的写法和分号键都在下面。'
 
   return (
-    <div className="mx-auto w-full max-w-[1180px] px-4 pb-14 pt-6 sm:px-6 lg:px-8 lg:pt-8">
+    <div className="mx-auto w-full max-w-[1180px] px-4 pb-8 pt-3 sm:px-6 lg:px-8">
       <PageHero
         eyebrow="01 / 键盘"
         title={heroTitle}
@@ -207,10 +207,7 @@ export default function KeyboardPage({
       />
 
       <section className="scheme-block" aria-label="方案切换">
-        <div className="scheme-block__head">
-          <span className="scheme-block__title">方案</span>
-          <span className="scheme-block__hint">选一套顺手的，下次打开还是它</span>
-        </div>
+        <span className="scheme-block__title">方案</span>
         <SchemeSwitcher schemes={SCHEMES} value={scheme.id} onChange={onPickScheme} />
       </section>
 
