@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="porcelain" data-tone="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="description" content="键谱：给所有人用的双拼与五笔键位手册。七套双拼加五笔 86，打开就能查，不用登录。" />
+    <meta name="theme-color" content="#FCFEFF" />
+    <title>键谱 · 双拼与五笔键位手册</title>
+    <script>
+      // 在首帧绘制前恢复外观，避免刷新时闪一下默认皮肤。
+      ;(function () {
+        try {
+          var THEMES = {
+            porcelain: 'light',
+            cinnabar: 'light',
+            gazette: 'light',
+            midnight: 'dark',
+            basalt: 'dark',
+            pineink: 'dark',
+          }
+          var mode = localStorage.getItem('jianpu:mode') || 'light'
+          var light = localStorage.getItem('jianpu:skinLight') || 'porcelain'
+          var dark = localStorage.getItem('jianpu:skinDark') || 'midnight'
+          if (!THEMES[light] || THEMES[light] !== 'light') light = 'porcelain'
+          if (!THEMES[dark] || THEMES[dark] !== 'dark') dark = 'midnight'
+          var theme
+          if (mode === 'system') {
+            var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches
+            theme = prefersDark ? 'midnight' : 'porcelain'
+          } else if (mode === 'dark') {
+            theme = dark
+          } else {
+            theme = light
+          }
+          var root = document.documentElement
+          root.setAttribute('data-theme', theme)
+          root.setAttribute('data-tone', THEMES[theme])
+          root.style.colorScheme = THEMES[theme]
+        } catch (error) {
+          // localStorage 不可用时保持默认青瓷。
+        }
+      })()
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
