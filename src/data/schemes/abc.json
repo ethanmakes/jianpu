@@ -1,0 +1,116 @@
+{
+  "id": "abc",
+  "name": "智能ABC",
+  "shortName": "ABC",
+  "kind": "shuangpin",
+  "tagline": "老牌方案 · 声母位置特别",
+  "description": "智能ABC双拼的翘舌声母位置与多数方案不同：zh 在 A、ch 在 E、sh 在 V；零声母用 O 引导。",
+  "zeroRule": "零声母统一加 O：啊 oa、安 oj、昂 oh、诶 oq、二 or。",
+  "specialInitials": {
+    "zh": "a",
+    "ch": "e",
+    "sh": "v"
+  },
+  "finals": {
+    "a": "a",
+    "o": "o",
+    "e": "e",
+    "i": "i",
+    "u": "u",
+    "ü": "v",
+    "ai": "l",
+    "ei": "q",
+    "ui": "m",
+    "ao": "k",
+    "ou": "b",
+    "iu": "r",
+    "ie": "x",
+    "an": "j",
+    "en": "f",
+    "in": "c",
+    "un": "n",
+    "ang": "h",
+    "eng": "g",
+    "ing": "y",
+    "ong": "s",
+    "ia": "d",
+    "ian": "w",
+    "iang": "t",
+    "iao": "z",
+    "iong": "s",
+    "ua": "d",
+    "uai": "c",
+    "uan": "p",
+    "uang": "t",
+    "uo": "o",
+    "er": "r",
+    "ue": "m",
+    "üe": "m"
+  },
+  "zeroInitials": {
+    "a": "oa",
+    "ai": "ol",
+    "an": "oj",
+    "ang": "oh",
+    "ao": "ok",
+    "e": "oe",
+    "ei": "oq",
+    "en": "of",
+    "eng": "og",
+    "er": "or",
+    "o": "oo",
+    "ou": "ob"
+  },
+  "notes": [
+    "特殊声母：zh → A、ch → E、sh → V。",
+    "ing 在 Y 键；ei 在 Q 键，ui 在 M 键。",
+    "ü 用 V 键：女 nv、绿 lv；üe 在 M 键。"
+  ],
+  "samples": [
+    {
+      "char": "双",
+      "pinyin": "shuang",
+      "code": "vt"
+    },
+    {
+      "char": "创",
+      "pinyin": "chuang",
+      "code": "et"
+    },
+    {
+      "char": "装",
+      "pinyin": "zhuang",
+      "code": "at"
+    },
+    {
+      "char": "想",
+      "pinyin": "xiang",
+      "code": "xt"
+    },
+    {
+      "char": "安",
+      "pinyin": "an",
+      "code": "oj"
+    },
+    {
+      "char": "昂",
+      "pinyin": "ang",
+      "code": "oh"
+    },
+    {
+      "char": "啊",
+      "pinyin": "a",
+      "code": "oa"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Rime 方案：double_pinyin_abc.schema.yaml",
+      "url": "https://github.com/rime/rime-double-pinyin/blob/master/double_pinyin_abc.schema.yaml"
+    },
+    {
+      "label": "试试双拼对照：智能ABC",
+      "url": "https://ulpb.app/schemes/zhinengabc/"
+    }
+  ]
+}

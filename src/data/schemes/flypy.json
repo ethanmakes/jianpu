@@ -1,0 +1,116 @@
+{
+  "id": "flypy",
+  "name": "小鹤双拼",
+  "shortName": "小鹤",
+  "kind": "shuangpin",
+  "tagline": "默认方案 · 低重码，节奏顺",
+  "description": "小鹤双拼把常用韵母放在手指容易够到的位置；零声母保留双字母全拼，单字母重复输入。",
+  "zeroRule": "单字母重复（aa / oo / ee）；双字母韵母保持全拼（an / ai）；昂 ah、鞥 eg。",
+  "specialInitials": {
+    "zh": "v",
+    "ch": "i",
+    "sh": "u"
+  },
+  "finals": {
+    "a": "a",
+    "o": "o",
+    "e": "e",
+    "i": "i",
+    "u": "u",
+    "ü": "v",
+    "ai": "d",
+    "ei": "w",
+    "ui": "v",
+    "ao": "c",
+    "ou": "z",
+    "iu": "q",
+    "ie": "p",
+    "an": "j",
+    "en": "f",
+    "in": "b",
+    "un": "y",
+    "ang": "h",
+    "eng": "g",
+    "ing": "k",
+    "ong": "s",
+    "ia": "x",
+    "ian": "m",
+    "iang": "l",
+    "iao": "n",
+    "iong": "s",
+    "ua": "x",
+    "uai": "k",
+    "uan": "r",
+    "uang": "l",
+    "uo": "o",
+    "er": "r",
+    "ue": "t",
+    "üe": "t"
+  },
+  "zeroInitials": {
+    "a": "aa",
+    "ai": "ai",
+    "an": "an",
+    "ang": "ah",
+    "ao": "ao",
+    "e": "ee",
+    "ei": "ei",
+    "en": "en",
+    "eng": "eg",
+    "er": "er",
+    "o": "oo",
+    "ou": "ou"
+  },
+  "notes": [
+    "ü 用 V 键：女 nv、绿 lv、略 lt。",
+    "ing 在 K 键，uai 与它共用 K 键。",
+    "特殊声母：zh → V、ch → I、sh → U。"
+  ],
+  "samples": [
+    {
+      "char": "双",
+      "pinyin": "shuang",
+      "code": "ul"
+    },
+    {
+      "char": "创",
+      "pinyin": "chuang",
+      "code": "il"
+    },
+    {
+      "char": "装",
+      "pinyin": "zhuang",
+      "code": "vl"
+    },
+    {
+      "char": "想",
+      "pinyin": "xiang",
+      "code": "xl"
+    },
+    {
+      "char": "安",
+      "pinyin": "an",
+      "code": "an"
+    },
+    {
+      "char": "昂",
+      "pinyin": "ang",
+      "code": "ah"
+    },
+    {
+      "char": "啊",
+      "pinyin": "a",
+      "code": "aa"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Rime 方案：double_pinyin_flypy.schema.yaml",
+      "url": "https://github.com/rime/rime-double-pinyin/blob/master/double_pinyin_flypy.schema.yaml"
+    },
+    {
+      "label": "试试双拼对照：小鹤双拼",
+      "url": "https://ulpb.app/schemes/xiaohe/"
+    }
+  ]
+}

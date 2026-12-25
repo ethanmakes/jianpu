@@ -1,0 +1,116 @@
+{
+  "id": "ziguang",
+  "name": "紫光双拼",
+  "shortName": "紫光",
+  "kind": "shuangpin",
+  "tagline": "自成一格 · ing 在分号",
+  "description": "紫光双拼的声母与韵母分布都和主流方案差异较大；ing 同样在分号键，零声母用 O 引导。",
+  "zeroRule": "零声母统一加 O：啊 oa、安 or、昂 os、欧 oz、二 oj。",
+  "specialInitials": {
+    "zh": "u",
+    "ch": "a",
+    "sh": "i"
+  },
+  "finals": {
+    "a": "a",
+    "o": "o",
+    "e": "e",
+    "i": "i",
+    "u": "u",
+    "ü": "v",
+    "ai": "p",
+    "ei": "k",
+    "ui": "n",
+    "ao": "q",
+    "ou": "z",
+    "iu": "j",
+    "ie": "d",
+    "an": "r",
+    "en": "w",
+    "in": "y",
+    "un": "m",
+    "ang": "s",
+    "eng": "t",
+    "ing": ";",
+    "ong": "h",
+    "ia": "x",
+    "ian": "f",
+    "iang": "g",
+    "iao": "b",
+    "iong": "h",
+    "ua": "x",
+    "uai": "y",
+    "uan": "l",
+    "uang": "g",
+    "uo": "o",
+    "er": "j",
+    "ue": "n",
+    "üe": "n"
+  },
+  "zeroInitials": {
+    "a": "oa",
+    "ai": "op",
+    "an": "or",
+    "ang": "os",
+    "ao": "oq",
+    "e": "oe",
+    "ei": "ok",
+    "en": "ow",
+    "eng": "ot",
+    "er": "oj",
+    "o": "oo",
+    "ou": "oz"
+  },
+  "notes": [
+    "特殊声母：zh → U、ch → A、sh → I。",
+    "ing 在 ; 键；ü 用 V 键；üe 在 N 键。",
+    "an 在 R 键，ang 在 S 键。"
+  ],
+  "samples": [
+    {
+      "char": "双",
+      "pinyin": "shuang",
+      "code": "ig"
+    },
+    {
+      "char": "创",
+      "pinyin": "chuang",
+      "code": "ag"
+    },
+    {
+      "char": "装",
+      "pinyin": "zhuang",
+      "code": "ug"
+    },
+    {
+      "char": "想",
+      "pinyin": "xiang",
+      "code": "xg"
+    },
+    {
+      "char": "安",
+      "pinyin": "an",
+      "code": "or"
+    },
+    {
+      "char": "昂",
+      "pinyin": "ang",
+      "code": "os"
+    },
+    {
+      "char": "啊",
+      "pinyin": "a",
+      "code": "oa"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Rime 方案：雾凇拼音 double_pinyin_ziguang.schema.yaml",
+      "url": "https://github.com/iDvel/rime-ice/blob/main/double_pinyin_ziguang.schema.yaml"
+    },
+    {
+      "label": "试试双拼对照：紫光双拼",
+      "url": "https://ulpb.app/schemes/ziguang/"
+    }
+  ]
+}

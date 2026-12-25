@@ -1,0 +1,116 @@
+{
+  "id": "pyjj",
+  "name": "拼音加加",
+  "shortName": "加加",
+  "kind": "shuangpin",
+  "tagline": "主排集中 · 首字母加韵母键",
+  "description": "拼音加加把常用韵母集中在主排键位；零声母统一取「首字母 + 韵母键」，如 安 af、昂 ag。",
+  "zeroRule": "零声母取「首字母 + 韵母键」：啊 aa、爱 as、安 af、昂 ag、二 eq、哦 oo。",
+  "specialInitials": {
+    "zh": "v",
+    "ch": "u",
+    "sh": "i"
+  },
+  "finals": {
+    "a": "a",
+    "o": "o",
+    "e": "e",
+    "i": "i",
+    "u": "u",
+    "ü": "v",
+    "ai": "s",
+    "ei": "w",
+    "ui": "v",
+    "ao": "d",
+    "ou": "p",
+    "iu": "n",
+    "ie": "m",
+    "an": "f",
+    "en": "r",
+    "in": "l",
+    "un": "z",
+    "ang": "g",
+    "eng": "t",
+    "ing": "q",
+    "ong": "y",
+    "ia": "b",
+    "ian": "j",
+    "iang": "h",
+    "iao": "k",
+    "iong": "y",
+    "ua": "b",
+    "uai": "x",
+    "uan": "c",
+    "uang": "h",
+    "uo": "o",
+    "er": "q",
+    "ue": "x",
+    "üe": "x"
+  },
+  "zeroInitials": {
+    "a": "aa",
+    "ai": "as",
+    "an": "af",
+    "ang": "ag",
+    "ao": "ad",
+    "e": "ee",
+    "ei": "ew",
+    "en": "er",
+    "eng": "et",
+    "er": "eq",
+    "o": "oo",
+    "ou": "op"
+  },
+  "notes": [
+    "特殊声母：zh → V、ch → U、sh → I。",
+    "ing 与 er 共用 Q 键；ü 用 V 键。",
+    "üe 与 uai 共用 X 键。"
+  ],
+  "samples": [
+    {
+      "char": "双",
+      "pinyin": "shuang",
+      "code": "ih"
+    },
+    {
+      "char": "创",
+      "pinyin": "chuang",
+      "code": "uh"
+    },
+    {
+      "char": "装",
+      "pinyin": "zhuang",
+      "code": "vh"
+    },
+    {
+      "char": "想",
+      "pinyin": "xiang",
+      "code": "xh"
+    },
+    {
+      "char": "安",
+      "pinyin": "an",
+      "code": "af"
+    },
+    {
+      "char": "昂",
+      "pinyin": "ang",
+      "code": "ag"
+    },
+    {
+      "char": "啊",
+      "pinyin": "a",
+      "code": "aa"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Rime 方案：double_pinyin_pyjj.schema.yaml",
+      "url": "https://github.com/rime/rime-double-pinyin/blob/master/double_pinyin_pyjj.schema.yaml"
+    },
+    {
+      "label": "试试双拼对照：拼音加加",
+      "url": "https://ulpb.app/schemes/pinyinjiajia/"
+    }
+  ]
+}

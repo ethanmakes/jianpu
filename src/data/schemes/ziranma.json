@@ -1,0 +1,116 @@
+{
+  "id": "ziranma",
+  "name": "自然码",
+  "shortName": "自然码",
+  "kind": "shuangpin",
+  "tagline": "经典方案 · 兼容最广",
+  "description": "自然码是许多双拼方案的母本，键位规律性强，几乎所有主流输入法都内置支持。",
+  "zeroRule": "与小鹤相同：单字母重复，双字母保持全拼；昂 ah、鞥 eg。",
+  "specialInitials": {
+    "zh": "v",
+    "ch": "i",
+    "sh": "u"
+  },
+  "finals": {
+    "a": "a",
+    "o": "o",
+    "e": "e",
+    "i": "i",
+    "u": "u",
+    "ü": "v",
+    "ai": "l",
+    "ei": "z",
+    "ui": "v",
+    "ao": "k",
+    "ou": "b",
+    "iu": "q",
+    "ie": "x",
+    "an": "j",
+    "en": "f",
+    "in": "n",
+    "un": "p",
+    "ang": "h",
+    "eng": "g",
+    "ing": "y",
+    "ong": "s",
+    "ia": "w",
+    "ian": "m",
+    "iang": "d",
+    "iao": "c",
+    "iong": "s",
+    "ua": "w",
+    "uai": "y",
+    "uan": "r",
+    "uang": "d",
+    "uo": "o",
+    "er": "r",
+    "ue": "t",
+    "üe": "t"
+  },
+  "zeroInitials": {
+    "a": "aa",
+    "ai": "ai",
+    "an": "an",
+    "ang": "ah",
+    "ao": "ao",
+    "e": "ee",
+    "ei": "ei",
+    "en": "en",
+    "eng": "eg",
+    "er": "er",
+    "o": "oo",
+    "ou": "ou"
+  },
+  "notes": [
+    "ü 用 V 键；ui 也在 V 键。",
+    "ing 与 uai 共用 Y 键。",
+    "特殊声母：zh → V、ch → I、sh → U。"
+  ],
+  "samples": [
+    {
+      "char": "双",
+      "pinyin": "shuang",
+      "code": "ud"
+    },
+    {
+      "char": "创",
+      "pinyin": "chuang",
+      "code": "id"
+    },
+    {
+      "char": "装",
+      "pinyin": "zhuang",
+      "code": "vd"
+    },
+    {
+      "char": "想",
+      "pinyin": "xiang",
+      "code": "xd"
+    },
+    {
+      "char": "安",
+      "pinyin": "an",
+      "code": "an"
+    },
+    {
+      "char": "昂",
+      "pinyin": "ang",
+      "code": "ah"
+    },
+    {
+      "char": "啊",
+      "pinyin": "a",
+      "code": "aa"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Rime 方案：double_pinyin.schema.yaml（自然码）",
+      "url": "https://github.com/rime/rime-double-pinyin/blob/master/double_pinyin.schema.yaml"
+    },
+    {
+      "label": "试试双拼对照：自然码",
+      "url": "https://ulpb.app/schemes/ziranma/"
+    }
+  ]
+}

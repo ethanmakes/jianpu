@@ -1,0 +1,116 @@
+{
+  "id": "microsoft",
+  "name": "微软双拼",
+  "shortName": "微软",
+  "kind": "shuangpin",
+  "tagline": "系统内置 · 与搜狗同键位",
+  "description": "微软拼音内置方案，与搜狗双拼键位一致；ing 在分号键，ü 在 Y 键，零声母用 O 引导。",
+  "zeroRule": "零声母统一加 O：啊 oa、安 oj、昂 oh、欧 ob、二 or。",
+  "specialInitials": {
+    "zh": "v",
+    "ch": "i",
+    "sh": "u"
+  },
+  "finals": {
+    "a": "a",
+    "o": "o",
+    "e": "e",
+    "i": "i",
+    "u": "u",
+    "ü": "y",
+    "ai": "l",
+    "ei": "z",
+    "ui": "v",
+    "ao": "k",
+    "ou": "b",
+    "iu": "q",
+    "ie": "x",
+    "an": "j",
+    "en": "f",
+    "in": "n",
+    "un": "p",
+    "ang": "h",
+    "eng": "g",
+    "ing": ";",
+    "ong": "s",
+    "ia": "w",
+    "ian": "m",
+    "iang": "d",
+    "iao": "c",
+    "iong": "s",
+    "ua": "w",
+    "uai": "y",
+    "uan": "r",
+    "uang": "d",
+    "uo": "o",
+    "er": "r",
+    "ue": "t",
+    "üe": "t"
+  },
+  "zeroInitials": {
+    "a": "oa",
+    "ai": "ol",
+    "an": "oj",
+    "ang": "oh",
+    "ao": "ok",
+    "e": "oe",
+    "ei": "oz",
+    "en": "of",
+    "eng": "og",
+    "er": "or",
+    "o": "oo",
+    "ou": "ob"
+  },
+  "notes": [
+    "ing 在 ; 键（分号）。",
+    "ü 用 Y 键：女 ny、绿 ly；üe 仍在 T 键。",
+    "特殊声母：zh → V、ch → I、sh → U。"
+  ],
+  "samples": [
+    {
+      "char": "双",
+      "pinyin": "shuang",
+      "code": "ud"
+    },
+    {
+      "char": "创",
+      "pinyin": "chuang",
+      "code": "id"
+    },
+    {
+      "char": "装",
+      "pinyin": "zhuang",
+      "code": "vd"
+    },
+    {
+      "char": "想",
+      "pinyin": "xiang",
+      "code": "xd"
+    },
+    {
+      "char": "安",
+      "pinyin": "an",
+      "code": "oj"
+    },
+    {
+      "char": "昂",
+      "pinyin": "ang",
+      "code": "oh"
+    },
+    {
+      "char": "啊",
+      "pinyin": "a",
+      "code": "oa"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Rime 方案：double_pinyin_mspy.schema.yaml",
+      "url": "https://github.com/rime/rime-double-pinyin/blob/master/double_pinyin_mspy.schema.yaml"
+    },
+    {
+      "label": "试试双拼对照：微软双拼",
+      "url": "https://ulpb.app/schemes/microsoft/"
+    }
+  ]
+}
