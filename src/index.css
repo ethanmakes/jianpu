@@ -1887,8 +1887,8 @@ a:hover {
   align-items: center;
   flex-wrap: wrap;
   gap: 7px 10px;
-  margin-bottom: 10px;
-  padding: 6px 9px;
+  margin-bottom: 12px;
+  padding: 8px 11px;
   border-radius: 16px;
   background: var(--panel-soft);
   border: 1px solid var(--line);
@@ -1922,7 +1922,7 @@ a:hover {
 }
 
 .index-search .search-field {
-  height: 34px;
+  height: 38px;
   gap: 7px;
   padding: 0 6px 0 10px;
   border-radius: 11px;
@@ -1998,8 +1998,8 @@ a:hover {
   align-items: center;
   flex-wrap: wrap;
   gap: 5px 10px;
-  margin-bottom: 10px;
-  padding: 6px 11px;
+  margin-bottom: 12px;
+  padding: 8px 13px;
   border-radius: 14px;
   background: var(--panel);
   border: 1px solid var(--line);
@@ -2036,7 +2036,7 @@ a:hover {
 .special-item__initial {
   color: var(--title);
   font-family: var(--font-display);
-  font-size: 17px;
+  font-size: 18px;
   font-weight: 700;
   line-height: 1.1;
   letter-spacing: 0.02em;
@@ -2050,8 +2050,8 @@ a:hover {
 }
 
 .special-item__key {
-  min-width: 23px;
-  height: 21px;
+  min-width: 25px;
+  height: 23px;
   display: inline-grid;
   place-items: center;
   padding: 0 6px;
@@ -2083,7 +2083,7 @@ a:hover {
 .index-columns {
   display: flex;
   align-items: flex-start;
-  gap: 10px;
+  gap: 12px;
 }
 
 .index-col {
@@ -2091,12 +2091,12 @@ a:hover {
   min-width: 0;
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 12px;
 }
 
 .index-card {
-  padding: 6px 9px 6px;
-  border-radius: 14px;
+  padding: 9px 12px 9px;
+  border-radius: 16px;
   background: var(--panel-soft);
   border: 1px solid var(--line);
 }
@@ -2106,15 +2106,15 @@ a:hover {
   align-items: center;
   justify-content: space-between;
   gap: 7px;
-  padding: 0 1px 5px;
-  margin-bottom: 2px;
+  padding: 0 3px 7px;
+  margin-bottom: 5px;
   border-bottom: 1px solid var(--line);
 }
 
 .index-card__letter {
   flex-shrink: 0;
-  min-width: 22px;
-  height: 21px;
+  min-width: 24px;
+  height: 24px;
   padding: 0 5px;
   display: inline-grid;
   place-items: center;
@@ -2122,7 +2122,7 @@ a:hover {
   background: var(--accent-soft);
   color: var(--accent);
   font-family: var(--font-display);
-  font-size: 12.5px;
+  font-size: 13.5px;
   font-weight: 700;
   line-height: 1;
   white-space: nowrap;
@@ -2135,7 +2135,7 @@ a:hover {
   margin: 0;
   color: var(--muted-strong);
   font-family: var(--font-display);
-  font-size: 13px;
+  font-size: 14px;
   font-weight: 600;
   line-height: 1.2;
 }
@@ -2157,15 +2157,15 @@ a:hover {
 .index-row {
   display: flex;
   align-items: center;
-  gap: 6px;
-  min-height: 29px;
-  padding: 2px 2px;
+  gap: 8px;
+  min-height: clamp(26px, 3.8vh, 46px);
+  padding: 2px 3px;
 }
 
 .final-label {
   color: var(--title);
   font-family: var(--font-key);
-  font-size: 16px;
+  font-size: 20px;
   font-weight: 700;
   line-height: 1.15;
   letter-spacing: 0.01em;
@@ -2174,7 +2174,7 @@ a:hover {
 
 .final-note {
   color: var(--muted);
-  font-size: 10.5px;
+  font-size: 11.5px;
   line-height: 1.2;
   white-space: nowrap;
 }
@@ -2190,18 +2190,18 @@ a:hover {
 
 .index-key {
   flex-shrink: 0;
-  min-width: 32px;
-  height: 24px;
+  min-width: 40px;
+  height: 33px;
   display: inline-grid;
   place-items: center;
-  padding: 0 7px;
-  border-radius: 8px;
+  padding: 0 8px;
+  border-radius: 9px;
   background: var(--key-bg);
   border: 1px solid var(--key-border);
   box-shadow: 0 2px 0 var(--key-edge), inset 0 1px 0 var(--key-inset);
   color: var(--accent);
   font-family: var(--font-key);
-  font-size: 15px;
+  font-size: 18px;
   font-weight: 800;
   line-height: 1;
   letter-spacing: 0.01em;
@@ -2812,12 +2812,12 @@ a:hover {
   }
 
   .index-row {
-    min-height: 36px;
+    min-height: 38px;
     gap: 8px;
   }
 
   .final-label {
-    font-size: 17px;
+    font-size: 18px;
   }
 
   .final-note {
@@ -2825,9 +2825,9 @@ a:hover {
   }
 
   .index-key {
-    min-width: 36px;
-    height: 28px;
-    font-size: 16px;
+    min-width: 38px;
+    height: 30px;
+    font-size: 17px;
   }
 
   .index-card__title {
@@ -3004,6 +3004,61 @@ a:hover {
   .mode-switch__btn {
     padding: 8px 4px;
     font-size: 12.5px;
+  }
+}
+
+@media (max-height: 920px) {
+  .final-label {
+    font-size: 18.5px;
+  }
+
+  .index-key {
+    height: 29px;
+    font-size: 17px;
+  }
+}
+
+@media (max-height: 840px) {
+  .index-row {
+    min-height: 26px;
+    padding: 1px 3px;
+  }
+
+  .final-label {
+    font-size: 17px;
+  }
+
+  .index-key {
+    min-width: 34px;
+    height: 24px;
+    font-size: 15px;
+  }
+
+  .index-card {
+    padding-top: 6px;
+    padding-bottom: 6px;
+  }
+
+  .index-card__head {
+    padding-bottom: 5px;
+    margin-bottom: 3px;
+  }
+}
+
+@media (max-height: 760px) {
+  .index-row {
+    min-height: 22px;
+    padding: 0 3px;
+  }
+
+  .final-label {
+    font-size: 16px;
+  }
+
+  .index-key {
+    min-width: 32px;
+    height: 21px;
+    font-size: 14px;
   }
 }
 

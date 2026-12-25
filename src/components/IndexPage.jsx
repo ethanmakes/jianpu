@@ -9,7 +9,7 @@ import SchemeSwitcher from './SchemeSwitcher.jsx'
 import SourcesBar from './SourcesBar.jsx'
 import { ArrowRightIcon } from './Icons.jsx'
 
-// 三列密排：a、e ｜ i、o ｜ u·ü；窄屏按 DOM 顺序 a、e、i、o、u 单列排开。
+// 三列密排，按列依次读：a、e ｜ i、o ｜ u·ü；窄屏按 DOM 顺序 a、e、i、o、u 单列排开。
 const COLUMN_LAYOUT = [
   ['a', 'e'],
   ['i', 'o'],
