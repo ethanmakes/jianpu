@@ -4,6 +4,7 @@
   "version": "1.0.0",
   "type": "module",
   "description": "键谱 — 双拼与五笔的键位手册，纯静态、免登录。",
+  "license": "MIT",
   "packageManager": "pnpm@12.15.0",
   "scripts": {
     "dev": "vite",
