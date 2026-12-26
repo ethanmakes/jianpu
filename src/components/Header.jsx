@@ -50,6 +50,15 @@ export default function Header({
           >
             韵母索引
           </button>
+          <button
+            type="button"
+            className="nav-tab"
+            aria-current={page === 'desktop' ? 'page' : undefined}
+            aria-pressed={page === 'desktop'}
+            onClick={() => onNavigate('desktop')}
+          >
+            桌面版
+          </button>
         </nav>
 
         {search ? <div className="header-search">{search}</div> : null}

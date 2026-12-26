@@ -17,6 +17,7 @@ import Footer from './components/Footer.jsx'
 import SearchBox from './components/SearchBox.jsx'
 import KeyboardPage from './components/KeyboardPage.jsx'
 import IndexPage from './components/IndexPage.jsx'
+import DesktopPage from './components/DesktopPage.jsx'
 import ThemeModal from './components/ThemeModal.jsx'
 
 const SCHEME_IDS = SCHEMES.map((scheme) => scheme.id)
@@ -161,7 +162,7 @@ export default function App() {
       <Header
         page={page}
         onNavigate={handleNavigate}
-        search={page === 'keyboard' ? searchBox : null}
+        search={page === 'index' ? null : searchBox}
         onOpenTheme={handleOpenTheme}
         theme={theme}
         mode={mode}
@@ -177,7 +178,7 @@ export default function App() {
             onQueryChange={setQuery}
             onClearSearch={handleClearSearch}
           />
-        ) : (
+        ) : page === 'index' ? (
           <IndexPage
             scheme={scheme}
             onPickScheme={handlePickScheme}
@@ -186,6 +187,8 @@ export default function App() {
             onNavigateKeyboard={() => handleNavigate('keyboard')}
             search={searchBox}
           />
+        ) : (
+          <DesktopPage onNavigate={handleNavigate} />
         )}
       </main>
 

@@ -141,3 +141,38 @@ export function LayersIcon(props) {
     </Svg>
   )
 }
+
+export function DownloadIcon(props) {
+  return (
+    <Svg {...props}>
+      <path d="M12 4v10.5M7.8 10.6 12 14.8l4.2-4.2" />
+      <path d="M5 18.5h14" />
+    </Svg>
+  )
+}
+
+export function BoltIcon(props) {
+  return (
+    <Svg {...props}>
+      <path d="M13.2 3.5 5.8 13.4h5.4l-.8 7.1 7.8-10.1h-5.5l.5-6.9Z" />
+    </Svg>
+  )
+}
+
+export function GlobeIcon(props) {
+  return (
+    <Svg {...props}>
+      <circle cx="12" cy="12" r="8.2" />
+      <path d="M3.8 12h16.4M12 3.8c2.3 2.3 3.5 5 3.5 8.2s-1.2 5.9-3.5 8.2c-2.3-2.3-3.5-5-3.5-8.2s1.2-5.9 3.5-8.2Z" />
+    </Svg>
+  )
+}
+
+export function PhoneIcon(props) {
+  return (
+    <Svg {...props}>
+      <rect x="6.5" y="3" width="11" height="18" rx="2.6" />
+      <path d="M10.5 17.6h3" />
+    </Svg>
+  )
+}

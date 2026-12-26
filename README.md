@@ -25,7 +25,14 @@ pnpm verify     # 校验键位数据、编码与索引逻辑（7138 项检查）
 | 韵母索引页 | 顶部只留一行工具栏（方案切换、排序切换、搜索框），无大标题与说明文；只列韵母与特殊声母：左边韵母、右边键位（`uang → L`）；特殊声母按当前方案置顶成一条紧凑条；韵母按首字母分 a / e / i / o / u·ü 五组，三列密排，组内可切字典序 / 频率序；行高与字号按视口高度自适应，34 个韵母 + 3 个特殊声母在 1080p 铺满一屏且不滚动 |
 | 全局搜索 | 每页都有搜索框；`Cmd+K`（Windows / Linux `Ctrl+K`）随时唤出并聚焦；输入完整拼音（`shuang`、`an`）或两键码（`ah`）直接给答案，并在键盘图上高亮对应两键；合法前缀（如 `sh`）提示未输完；当前方案查不到时给出跨方案提示；五笔 86 下提示并可一键切回双拼 |
 | 六套皮肤 | 青瓷、笺纸、刊物（浅色）；深靛、玄石、松烟（深色）。浅色 / 深色 / 跟随系统三种模式，浅色与深色皮肤分别记忆；只换颜色不换版式 |
+| 桌面版页 | 导航第三项「桌面版」：大标题与介绍、特色 4 条、功能 6 条、演示图（`src/assets/desktop-demo.gif`，960×634）、下载按钮直达 [Release v1.0.0](https://github.com/ethanmakes/jianpu-desktop/releases/tag/v1.0.0)、三步安装说明（zip 解压 → 把 键谱.app 拖进「应用程序」→ 首次右键打开，需 macOS 14+）、底部键谱三件套入口；页头保留搜索框，不影响键盘页与索引页 |
 | 响应式 | 手机宽度下键盘图横向滚动、索引页单列；副屏常驻友好（信息密度适中、字号够大） |
+
+### 键谱三件套
+
+- 网页版（本站）：浏览器打开即用，零安装。
+- 桌面版：[ethanmakes/jianpu-desktop](https://github.com/ethanmakes/jianpu-desktop) — macOS 悬浮速查窗，下载见 [v1.0.0 Release](https://github.com/ethanmakes/jianpu-desktop/releases/tag/v1.0.0)。
+- 手机版：[ethanmakes/jianpu-flypy](https://github.com/ethanmakes/jianpu-flypy) — 元书输入法的小鹤双拼皮肤。
 
 ### 零声母规则（各方案不同，已在页面逐套写明）
 
@@ -119,7 +126,8 @@ index.html                 首帧皮肤恢复脚本 + 挂载点
 src/
   App.jsx                  应用壳：页面切换、偏好持久化、Cmd/Ctrl+K 监听
   index.css                全部样式（主题变量、键帽、索引、弹窗、响应式）
-  components/              Header / SearchBox / KeyboardPage / IndexPage / ThemeModal 等手写组件
+  components/              Header / SearchBox / KeyboardPage / IndexPage / DesktopPage / ThemeModal 等手写组件
+  assets/desktop-demo.gif  桌面版页演示图（构建时由 Vite 打包）
   lib/
     shuangpin.js           键位表、编码、索引分组、搜索与反查
     themes.js              六套皮肤与解析规则
