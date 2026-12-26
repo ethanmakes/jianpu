@@ -3,6 +3,20 @@
 给所有人用的双拼与五笔键位速查站。打开就能查：三排键帽看韵母、韵母索引反着查、输入拼音直接给两键答案。
 纯静态、无后端、免登录；方案、排序、皮肤记在本机 `localStorage` 里。
 
+本站是「键谱三件套」里的**网页版**，同一套键位数据还做成了 macOS 桌面版与手机版元书皮肤，见下方[相关项目](#键谱三件套相关项目)；站内第三页「桌面版」也专门介绍桌面版并给出下载入口。
+
+## 键谱三件套（相关项目）
+
+| 形态 | 仓库 / 地址 | 说明 |
+| --- | --- | --- |
+| 网页版（本站） | 当前仓库 `ethanmakes/jianpu` | 浏览器打开即用，零安装；键盘页、韵母索引、桌面版介绍页 |
+| 桌面版 | [ethanmakes/jianpu-desktop](https://github.com/ethanmakes/jianpu-desktop) | macOS 原生悬浮速查窗：置顶不抢焦点、快捷键即唤即隐、速查索引 / 横向键盘图双形态、8 套方案与 8 套皮肤、离线可用；[下载 v1.0.0](https://github.com/ethanmakes/jianpu-desktop/releases/tag/v1.0.0)（macOS 14+） |
+| 手机版 · 元书皮肤 | [ethanmakes/jianpu-flypy](https://github.com/ethanmakes/jianpu-flypy) | 元书输入法的小鹤双拼皮肤：韵母直接印在键帽上 |
+
+![键谱桌面版演示：Xcode 写代码时唤出小鹤双拼键盘图并高亮按键](src/assets/desktop-demo.gif)
+
+> 桌面版用 Swift + AppKit / SwiftUI 写成，约 1.1 MB、零网络请求；本站 `src/assets/desktop-demo.gif` 即取自桌面版仓库的演示图。
+
 ## 快速开始
 
 ```bash
@@ -27,12 +41,6 @@ pnpm verify     # 校验键位数据、编码与索引逻辑（7138 项检查）
 | 六套皮肤 | 青瓷、笺纸、刊物（浅色）；深靛、玄石、松烟（深色）。浅色 / 深色 / 跟随系统三种模式，浅色与深色皮肤分别记忆；只换颜色不换版式 |
 | 桌面版页 | 导航第三项「桌面版」：大标题与介绍、特色 4 条、功能 6 条、演示图（`src/assets/desktop-demo.gif`，960×634）、下载按钮直达 [Release v1.0.0](https://github.com/ethanmakes/jianpu-desktop/releases/tag/v1.0.0)、三步安装说明（zip 解压 → 把 键谱.app 拖进「应用程序」→ 首次右键打开，需 macOS 14+）、底部键谱三件套入口；页头保留搜索框，不影响键盘页与索引页 |
 | 响应式 | 手机宽度下键盘图横向滚动、索引页单列；副屏常驻友好（信息密度适中、字号够大） |
-
-### 键谱三件套
-
-- 网页版（本站）：浏览器打开即用，零安装。
-- 桌面版：[ethanmakes/jianpu-desktop](https://github.com/ethanmakes/jianpu-desktop) — macOS 悬浮速查窗，下载见 [v1.0.0 Release](https://github.com/ethanmakes/jianpu-desktop/releases/tag/v1.0.0)。
-- 手机版：[ethanmakes/jianpu-flypy](https://github.com/ethanmakes/jianpu-flypy) — 元书输入法的小鹤双拼皮肤。
 
 ### 零声母规则（各方案不同，已在页面逐套写明）
 
