@@ -14,7 +14,7 @@ import {
   SparkIcon,
 } from './Icons.jsx'
 
-const RELEASE_URL = 'https://github.com/ethanmakes/jianpu-desktop/releases/tag/v1.0.0'
+const RELEASE_URL = 'https://github.com/ethanmakes/jianpu-desktop/releases/tag/v1.0.1'
 const DESKTOP_REPO = 'https://github.com/ethanmakes/jianpu-desktop'
 const FLYPY_REPO = 'https://github.com/ethanmakes/jianpu-flypy'
 
@@ -59,7 +59,7 @@ const FEATURES = [
   },
   {
     title: '跟随输入（可选）',
-    text: '默认固定悬浮；切到「跟随」后，新手模式一打字就浮在输入框上方，熟练模式停顿超过阈值才出现。多显示器自动定位到正在打字的屏幕，只按需申请辅助功能权限，不记录输入内容。',
+    text: '默认固定悬浮；切到「跟随」后，新手模式一打字就浮在输入框上方，熟练模式停顿超过阈值才出现。v1.0.1 起可勾选「手动隐藏，停止跟随」，按 Esc 只临时藏这一次，下次照常弹出。多显示器自动定位到正在打字的屏幕，只按需申请辅助功能权限，不记录输入内容。',
   },
   {
     title: '搜索小窗',
@@ -75,7 +75,7 @@ const STEPS = [
   {
     text: (
       <>
-        下载 <code>键谱 v1.0.0.zip</code> 并解压，得到 <code>键谱.app</code>。
+        下载 <code>jianpu-v1.0.1.zip</code> 并解压，得到 <code>键谱.app</code>。
       </>
     ),
   },
@@ -124,7 +124,7 @@ export default function DesktopPage({ onNavigate }) {
             </a>
           </div>
           <ul className="desktop-meta" aria-label="版本信息">
-            <li>v1.0.0</li>
+            <li>v1.0.1</li>
             <li>macOS 14+</li>
             <li>原生 Swift · 约 1.1 MB</li>
             <li>离线可用</li>
@@ -220,7 +220,7 @@ export default function DesktopPage({ onNavigate }) {
               下载
             </h2>
             <p className="desktop-get__lead">
-              当前版本 v1.0.0，需要 macOS 14.0 或更高。zip 解压即用，不用安装器。
+              当前版本 v1.0.1，需要 macOS 14.0 或更高。zip 解压即用，不用安装器。
             </p>
             <div className="desktop-get__actions">
               <a
@@ -231,7 +231,7 @@ export default function DesktopPage({ onNavigate }) {
                 data-desktop-download="true"
               >
                 <DownloadIcon size={17} />
-                下载 macOS 版 v1.0.0
+                下载 macOS 版 v1.0.1
               </a>
               <a className="desktop-get__repo" href={DESKTOP_REPO} target="_blank" rel="noreferrer">
                 在 GitHub 查看源码
